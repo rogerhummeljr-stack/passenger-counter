@@ -1,5 +1,5 @@
 body {
-    background-image: url("sunset.jpeg");
+    background-image: url("sunset.jpg");
     background-size: cover;
     font-family: 'Open Sans', 'Helvetica Neue', sans-serif;
     text-align: center;
@@ -37,11 +37,11 @@ button {
 }
 
 #increment-btn {
-    background: #2C2891;
+    background: red;
 }
 
 #save-btn {
-    background: #1C7947;
+    background: blue;
 }
 
 #save-el {
